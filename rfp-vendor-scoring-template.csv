@@ -1,0 +1,10 @@
+Criterion,Weight (%),Vendor A score (1-5),Vendor B score (1-5),Vendor C score (1-5),Notes
+Functional fit to requirements,25,,,,
+Total cost of ownership,20,,,,
+Implementation approach and timeline,15,,,,
+Integration with existing systems,10,,,,
+Security and privacy,10,,,,
+SLA terms and support,10,,,,
+References and track record,5,,,,
+Training and adoption support,5,,,,
+Weighted total,100,,,,Score = sum of (weight x score) / 100
